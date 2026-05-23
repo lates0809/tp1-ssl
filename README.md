@@ -33,4 +33,4 @@ src/
 Makefile
 README.md
 
-## Entrega realizada mediante Pull Request
+## Actualización PR
